@@ -1,0 +1,6 @@
+# OpenCV 5'te Caffe model yükleyicisi (readNetFromCaffe) kaldırıldığı için 4.x kullanılıyor.
+opencv-contrib-python>=4.8,<5
+numpy
+matplotlib
+scikit-image
+jupyter
