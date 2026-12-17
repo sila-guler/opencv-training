@@ -50,7 +50,8 @@ jupyter notebook            # notebooks/ klasöründen çalıştır
 ## Veri
 
 - `images/` ve `videos/` içindeki dosyalar `setup_data.py` ile üretilir: bir kısmı scikit-image'ın açık lisanslı örnek görselleri,
-  bir kısmı (dama tahtaları, logo, doldurulmuş form fotoğrafı, panorama parçaları, HDR pozlama serisi, takip videosu) sentetik.
+  bir kısmı (dama tahtaları, logo, doldurulmuş form fotoğrafı, panorama parçaları, takip videosu) sentetik.
+- HDR pozlama serisi (`img_0.033.jpg` … `img_15.jpg`) videodaki St. Louis Old Courthouse fotoğrafları ([LearnOpenCV](https://github.com/spmallick/learnopencv/tree/master/hdr)), 1000 piksel genişliğe küçültüldü.
 - Kendi fotoğraflarınla denemek için `images/` klasörüne koyup notebook'taki dosya adını değiştirmen yeterli.
   13. notebook `images/person.jpg` varsa onu kullanır.
 
@@ -62,10 +63,9 @@ jupyter notebook            # notebooks/ klasöründen çalıştır
 |---|---|---|
 | Yüz tespiti (Caffe, ~5 MB) | `deploy.prototxt`, `res10_300x300_ssd_iter_140000_fp16.caffemodel` | OpenCV GitHub |
 | SSD MobileNet V2 COCO (TensorFlow) | `frozen_inference_graph.pb`, `ssd_mobilenet_v2_coco_2018_03_29.pbtxt`, `coco_class_labels.txt` | TensorFlow Model Zoo, OpenCV GitHub |
-| OpenPose MPI (Caffe, ~200 MB) | `pose_deploy_linevec_faster_4_stages.prototxt`, `pose_iter_160000.caffemodel` | CMU OpenPose |
+| OpenPose MPI (Caffe, ~200 MB) | `pose_deploy_linevec_faster_4_stages.prototxt`, `pose_iter_160000.caffemodel` | CMU OpenPose GitHub, Hugging Face kopyası |
 
-CMU'nun model sunucusu zaman zaman erişilemez oluyor. `pose_iter_160000.caffemodel` inmezse OpenPose GitHub reposundaki
-indirme talimatlarına bakıp dosyayı elle `models/` klasörüne koyabilirsin.
+CMU'nun eski model sunucusu kapandığı için OpenPose ağırlıkları Hugging Face'teki bir kopyadan indiriliyor.
 
 ## Videolardan öne çıkan notlar
 
