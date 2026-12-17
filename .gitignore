@@ -1,0 +1,11 @@
+# Notebook'ların ürettiği dosyalar
+notebooks/output/
+
+# Büyük model dosyaları (download_models.py ile indirilir)
+models/
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
